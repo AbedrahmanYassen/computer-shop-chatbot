@@ -1,0 +1,35 @@
+{
+  "name": "computer-shop",
+  "version": "1.0.0",
+  "description": "This is a chatbot for a fictional computer chatbot",
+  "license": "ISC",
+  "author": "Abdelrhman Yaseen",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@langchain/classic": "^1.0.6",
+    "@langchain/community": "^1.1.0",
+    "@langchain/core": "^1.1.5",
+    "@langchain/google-genai": "^2.1.0",
+    "@langchain/langgraph": "^1.0.4",
+    "@langchain/ollama": "^1.1.0",
+    "@langchain/openai": "^1.2.0",
+    "@langchain/textsplitters": "^1.0.1",
+    "@openrouter/sdk": "^0.2.11",
+    "cheerio": "^1.1.2",
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^17.2.3",
+    "env": "^0.0.2",
+    "express": "^5.2.1",
+    "fs": "^0.0.1-security",
+    "langchain": "^1.2.0",
+    "mongoose": "^9.0.1",
+    "multer": "^2.0.2",
+    "openai": "^6.10.0",
+    "path": "^0.12.7",
+    "zod": "^4.1.13"
+  }
+}

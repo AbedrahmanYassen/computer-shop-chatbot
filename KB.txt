@@ -1,0 +1,157 @@
+**Shop Name:** NovaTech Computers
+**Type:** Computer & Technology Retail and Repair Shop
+
+---
+
+## 1. General Information
+
+NovaTech Computers is a local computer shop that sells computers, accessories, and provides repair and technical support services.
+The shop serves students, professionals, and gamers.
+
+**Working Hours:**
+
+* Saturday to Thursday: 9:00 AM – 8:00 PM
+* Friday: Closed
+
+**Location:**
+Main Street, Downtown Area
+
+**Contact:**
+
+* Phone: 059-123-4567
+* Email: [support@novatech.fake](mailto:support@novatech.fake)
+
+---
+
+## 2. Products in Stock
+
+### 2.1 Desktop Computers
+
+* **Nova Office PC**
+
+  * Intel Core i5 (10th Gen)
+  * 8GB RAM
+  * 256GB SSD
+  * Price: $550
+  * Stock: 6 units
+
+* **Nova Gamer X**
+
+  * AMD Ryzen 5 5600X
+  * 16GB RAM
+  * 1TB SSD
+  * NVIDIA RTX 3060
+  * Price: $1,200
+  * Stock: 3 units
+
+---
+
+### 2.2 Laptops
+
+* **AeroBook Student 14**
+
+  * Intel Core i3
+  * 8GB RAM
+  * 256GB SSD
+  * 14-inch display
+  * Price: $480
+  * Stock: 8 units
+
+* **ProWork 15**
+
+  * Intel Core i7
+  * 16GB RAM
+  * 512GB SSD
+  * Price: $980
+  * Stock: 4 units
+
+* **Titan Gaming Laptop**
+
+  * AMD Ryzen 7
+  * 16GB RAM
+  * 1TB SSD
+  * NVIDIA RTX 3070
+  * Price: $1,600
+  * Stock: 2 units
+
+---
+
+### 2.3 Accessories
+
+* Mechanical Keyboard (RGB) – $45 – Stock: 15
+* Wireless Mouse – $25 – Stock: 20
+* Gaming Headset – $60 – Stock: 10
+* 24-inch Full HD Monitor – $140 – Stock: 7
+* USB Flash Drive 64GB – $10 – Stock: 30
+* External Hard Drive 1TB – $55 – Stock: 12
+
+---
+
+### 2.4 Networking Equipment
+
+* Wi-Fi Router (Dual Band) – $50 – Stock: 9
+* Modem – $40 – Stock: 5
+* Ethernet Cable (5m) – $5 – Stock: 25
+
+---
+
+## 3. Services Offered
+
+* Computer repair and troubleshooting
+* Operating system installation (Windows, Linux)
+* Virus and malware removal
+* Hardware upgrades (RAM, SSD, GPU)
+* Data backup and recovery
+* Laptop screen replacement
+* Custom PC building
+
+---
+
+## 4. Repair Policy
+
+* Devices are inspected before repair.
+* Customers receive a price estimate before work begins.
+* Repair time usually takes 1–3 business days.
+* NovaTech Computers is not responsible for data loss if the customer did not request a backup.
+
+---
+
+## 5. Warranty Policy
+
+* New products include a manufacturer warranty.
+* Repair services have a 30-day service warranty.
+* Physical damage or misuse voids warranty coverage.
+
+---
+
+## 6. Payment Methods
+
+Accepted payment methods:
+
+* Cash
+* Credit/Debit cards
+
+---
+
+## 7. Returns & Exchanges
+
+* Products can be returned within 7 days if unopened.
+* Defective products can be exchanged within 14 days with a receipt.
+* Software products are non-refundable.
+
+---
+
+## 8. Frequently Asked Questions (FAQ)
+
+**Q: Do you build custom gaming PCs?**
+A: Yes, we offer custom PC building based on customer needs and budget.
+
+**Q: Are all listed products always available?**
+A: Product availability depends on current stock and may change daily.
+
+**Q: Do you install purchased hardware?**
+A: Yes, installation services are available for an additional fee.
+
+---
+
+**End of Knowledge Base**
