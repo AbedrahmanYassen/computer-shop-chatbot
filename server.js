@@ -49,7 +49,6 @@ const openai = new OpenAI({
 app.use(express.urlencoded({ extended: true }));
 app.use(express.json());
 app.use(express.static(path.join(__dirname, "public")));
-app.use(cookieParser());
 
 // const SESSION_COOKIE_NAME = "sv_session_id";
 
@@ -95,7 +94,7 @@ app.post("/api/chat", uploads.single("file"), async (req, res) => {
       fs.readFileSync(file.path).toString("base64");
     }
 
-    const response = await  run(userInput );
+    const response = await  run(userInput);
     console.log("AI Response: ", response);
     res.send(response);
 

@@ -5,13 +5,9 @@ import * as z from "zod";
 import dotenv from "dotenv";
 import { MemorySaver } from "@langchain/langgraph";
 import { response } from "express";
-import {tools}  from "./rag.js";
-import { SystemMessage } from "@langchain/core/messages";
 import {systemPrompt} from "./systemPrompt.js";
-import {
-    trimMessages,
-} from "langchain";
-import { createAgent } from "langchain";
+import {trimMessages} from "langchain";
+import {retriever} from "./rag.js";
 
 
 
@@ -44,7 +40,6 @@ const model = new ChatOpenAI({
     preModelCallHooks:stateModifier, 
 });
 
-const agent = createAgent({ model: model, tools, systemPrompt });
 
 const builder = new StateGraph(MessagesZodState)
   .addNode("call_model", async (state) => {
@@ -64,9 +59,11 @@ const config = {
 
 async function runModel(userInput) {
   let response = "";
+  const ragResponse = await retriever(userInput);
+  console.log("RAG Response: ", ragResponse);
   const messages = [
     { role: "system", content: systemPrompt },
-    { role: "user", content: userInput }
+    { role: "user", content: userInput + ragResponse},
   ];
   for await (const chunk of await graph.stream(
     { messages },
@@ -74,7 +71,7 @@ async function runModel(userInput) {
   )) {
     console.log("chunk:", chunk.messages.at(-1));
     console.log(chunk.messages.at(-1)?.content);
-    response = response + chunk.messages.at(-1)?.content;
+    response =  chunk.messages.at(-1)?.content;
   }
 
 

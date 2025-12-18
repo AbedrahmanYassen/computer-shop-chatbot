@@ -48,35 +48,63 @@ Main Street, Downtown Area
 
 ### 2.2 Laptops
 
-* **AeroBook Student 14**
+Product Name,Specifications,Price,Stock
+ZenFlow 13,"OLED 13"", Intel i5, 8GB RAM, 256GB SSD",$750,12
+ZenFlow 13 Pro,"OLED 13"", Intel i7, 16GB RAM, 512GB SSD","$1,100",5
+PeakPerform 15,"Ryzen 5, 16GB RAM, 512GB SSD, Vega Graphics",$650,10
+PeakPerform 15 Ultra,"Ryzen 9, 32GB RAM, 1TB SSD, RTX 4060","$1,450",3
+AeroSlim Air,"M2 Chip, 8GB RAM, 256GB SSD, 13.6"" Liquid Retina",$999,15
+AeroSlim Pro 14,"M2 Pro, 16GB RAM, 512GB SSD, 14"" ProMotion","$1,999",7
+Titan Forge G1,"Intel i7-13th Gen, 16GB RAM, 1TB SSD, RTX 4070","$1,750",4
+Titan Forge G2,"Intel i9, 64GB RAM, 2TB SSD, RTX 4090","$3,200",2
+StudyBuddy 11,"Celeron N4020, 4GB RAM, 64GB eMMC, ChromeOS",$199,25
+StudyBuddy 14,"Intel i3, 8GB RAM, 128GB SSD, Windows 11 S",$349,18
+Nomad Go 12,"Detachable Keyboard, Intel Gold, 8GB RAM, 128GB",$599,9
+Nomad Business 15,"Intel i5, 16GB RAM, 512GB SSD, LTE Support",$899,6
+Creator X1,"4K Touch, Intel i7, 32GB RAM, 1TB SSD, RTX 4050","$1,600",4
+Creator X2,"8K Display, Intel i9, 64GB RAM, 4TB SSD, RTX 4080","$3,800",1
+RuggedPath 14,"Water Resistant, i5, 16GB RAM, 512GB SSD, GPS","$1,250",3
+SwiftLink 13,"Qualcomm Snapdragon, 8GB RAM, 256GB, 5G",$799,8
+VisionBook 16,"16:10 Display, Ryzen 7, 16GB RAM, 512GB SSD",$850,11
+Pulse Gaming L1,"Ryzen 5, 8GB RAM, 512GB SSD, GTX 1650",$599,14
+Pulse Gaming L2,"Ryzen 7, 16GB RAM, 1TB SSD, RTX 3060",$950,6
+Onyx Stealth,"Carbon Fiber, i7, 16GB RAM, 512GB SSD","$1,350",5
+Nova Basic 15,"Intel i3, 4GB RAM, 256GB SSD",$299,20
+Nova Home 15,"Intel i5, 12GB RAM, 512GB SSD",$499,12
+Granite Workstation,"Xeon Processor, 128GB RAM, 2TB SSD, RTX A5000","$4,500",2
+Volt Lite 13,"Fanless, Intel i3, 8GB RAM, 256GB SSD",$450,10
+Volt Plus 14,"Fanless, Intel i5, 16GB RAM, 512GB SSD",$650,8
+Streamer Edge 15,"i7, 32GB RAM, 1TB SSD, Integrated Capture Card","$1,550",3
+Latitude Pro 13,"Intel i7, 16GB RAM, 256GB SSD, Privacy Filter","$1,150",7
+Latitude Pro 15,"Intel i7, 32GB RAM, 1TB SSD, Smart Card Reader","$1,400",4
+PixelPoint 14,"120Hz Screen, Ryzen 5, 16GB RAM, 512GB SSD",$720,9
+Zenith Fold,"Foldable Screen, i7, 16GB RAM, 1TB SSD","$2,499",2
 
-  * Intel Core i3
-  * 8GB RAM
-  * 256GB SSD
-  * 14-inch display
-  * Price: $480
-  * Stock: 8 units
+### 2.3 Smart phones 
 
-* **ProWork 15**
+Product Name,Specifications,Price,Stock
+Orion S23,"6.1"" AMOLED, 128GB, Triple Camera",$799,20
+Orion S23 Ultra,"6.8"" AMOLED, 512GB, 200MP Camera, Stylus","$1,199",8
+Nebula Flip,"Foldable 6.7"", 256GB, Dual Display",$950,5
+Nebula Fold,"Foldable 7.6"", 512GB, Productivity Suite","$1,700",3
+SwiftPhone 8,"5.5"" Compact, 64GB, Water Resistant",$399,15
+SwiftPhone 8 Pro,"6.3"" OLED, 128GB, AI Photo Features",$649,10
+Titan Cell Rugged,"10,000mAh Battery, Shockproof, Night Vision",$450,12
+AeroPhone 15,"A16 Chip, 128GB, USB-C",$799,25
+AeroPhone 15 Pro,"Titanium Frame, A17 Pro, 256GB, Action Button","$1,099",14
+ZenMax 10,"6.7"" Screen, 5000mAh, 48MP Camera",$250,30
+ZenMax 10 Lite,"6.5"" Screen, 4000mAh, 13MP Camera",$149,40
+GamerPhone X,"165Hz Display, 16GB RAM, Shoulder Triggers",$899,6
+PixelPoint Phone,"Pure Android, 128GB, Best-in-class HDR",$599,18
+Vision One,"Under-display Camera, 256GB, Silk Finish",$750,7
+Bolt 5G,"Budget 5G, 64GB, 90Hz Display",$199,50
+Nova Prime,"108MP Camera, Fast Charging 120W, 256GB",$550,11
+Nova SE,"6.1"" OLED, 64GB, Compact Design",$349,22
+Quantum Q1,"Satellite Messaging, 512GB, Ceramic Body","$1,300",4
+Echo Phone,"Sustainably Sourced Materials, Modular Parts",$499,9
+Drift Z,"Curved Edge Display, 128GB, 60x Zoom",$680,13
 
-  * Intel Core i7
-  * 16GB RAM
-  * 512GB SSD
-  * Price: $980
-  * Stock: 4 units
-
-* **Titan Gaming Laptop**
-
-  * AMD Ryzen 7
-  * 16GB RAM
-  * 1TB SSD
-  * NVIDIA RTX 3070
-  * Price: $1,600
-  * Stock: 2 units
-
----
-
-### 2.3 Accessories
+### 2.4 Accessories
 
 * Mechanical Keyboard (RGB) – $45 – Stock: 15
 * Wireless Mouse – $25 – Stock: 20
@@ -87,7 +115,7 @@ Main Street, Downtown Area
 
 ---
 
-### 2.4 Networking Equipment
+### 2.5 Networking Equipment
 
 * Wi-Fi Router (Dual Band) – $50 – Stock: 9
 * Modem – $40 – Stock: 5
@@ -153,5 +181,4 @@ A: Product availability depends on current stock and may change daily.
 A: Yes, installation services are available for an additional fee.
 
 ---
-
 **End of Knowledge Base**

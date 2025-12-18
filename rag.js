@@ -5,7 +5,6 @@ import { CheerioWebBaseLoader } from "@langchain/community/document_loaders/web/
 import { RecursiveCharacterTextSplitter } from "@langchain/textsplitters";
 import * as z from "zod";
 import { tool } from "@langchain/core/tools";
-import {run} from "./ai.js";
 import { ChatOpenAI } from "@langchain/openai";
 import fs from "fs";
 
@@ -28,12 +27,15 @@ const docs = [{ pageContent: fileContent, metadata: { source: "KB.txt" } }];
 
 
 const splitter = new RecursiveCharacterTextSplitter({
-  chunkSize: 1000,
-  chunkOverlap: 200,
-});
+chunkSize: 1000,   chunkOverlap: 200, // High overlap ensures names stay with their prices separators: ["\n## ", "\n### ", "\n\n", "\n", " "], });
+  separators: ["\n## ", "\n### ", "\n\n", "\n", " "], });
 const allSplits = await splitter.splitDocuments(docs);
 console.log(`Split blog post into ${allSplits.length} sub-documents.`);
 
+
+for (let i = 0; i < allSplits.length; i++) {
+  allSplits[i].metadata.source = `KB.txt - chunk ${i + 1}`;
+} 
 
 
 //-- storing elemtns --//
@@ -64,36 +66,11 @@ const retrieve = tool(
 );
 
 
-
-export const tools = [retrieve];
-
-
-
+async function retrieveOnly(query) {
+  return retrieve.invoke({ query });
+}
 
 
 
-// // let agentInputs = { messages: [{ role: "user", content: inputMessage }] };
 
-// // const stream = await agent.stream(agentInputs, {
-// //   streamMode: "values",
-// // });
-// const model = new ChatOpenAI({
-//     modelName: process.env.OPENROUTER_MODEL_NAME,
-//     apiKey: process.env.OPENROUTER_API_KEY,
-//     configuration: {
-//         baseURL: "https://openrouter.ai/api/v1",
-//     },
-//     tools: tools,systemPrompt , 
-
-// });
-
-//     const response = await model.invoke([{ role: "user", content: inputMessage }]);
-//     console.log(response.content);
-
-// // for await (const step of stream) {
-// //   const lastMessage = step.messages[step.messages.length - 1];
-// //   console.log(`[${lastMessage.role}]: ${lastMessage.content}`);
-// //   console.log("-----\n");
-// // }
-
-
+export const retriever =   retrieveOnly ;
