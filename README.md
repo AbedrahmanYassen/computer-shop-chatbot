@@ -1,51 +1,93 @@
-![Binaryhood](Logo/BinaryhoodLogo.png)
+# NovaTech Computers - Chatbot
 
-# Chatbot-v2
+A chatbot application for NovaTech Computers, a fictional computer shop that sells computers, accessories, and provides repair services.
 
-## Installation & Setup
+## Overview
 
-[Install Node] https://nodejs.org/en
+NovaTech Assistant is an AI-powered chatbot that helps customers find information about products in stock, check availability and prices, explain services, and answer frequently asked questions. The chatbot uses a Retrieval-Augmented Generation (RAG) system to provide accurate responses based on a predefined knowledge base.
 
-Ensure Node is installed by running the following command
+## Features
 
+- AI-powered customer support for a computer shop
+- Product inquiry (desktops, laptops, smartphones, accessories)
+- Stock availability checking
+- Service information (repairs, warranties, policies)
+- FAQ answering
+- Knowledge base integration
+
+## Technologies Used
+
+- Node.js
+- Express.js
+- LangChain
+- LangGraph
+- OpenRouter API
+- MongoDB
+- Mongoose
+- Multer
+- Dotenv
+
+## Setup
+
+1. Clone the repository:
+```bash
+git clone <repository-url>
+cd computer-shop
 ```
-node -v
-```
 
-If you have node installed then check if npm is installed correctly
-
-```
-npm -v
-```
-
-## Environment Variables
-
-Create a `.env` file in the root directory of your project and add the following:
-
-```
-GEMINI_API_KEY={YOUR_API_KEY}
-```
-Replace `{YOUR_API_KEY}` with your actual API key for [Gemini](https://ai.google.dev/gemini-api/docs/api-key).
-
-## Running Chatbot-v2 Application in Terminal
-
-```
-cd into your directory
-```
-```
+2. Install dependencies:
+```bash
 npm install
 ```
 
+3. Create a `.env` file in the root directory with the following variables:
+```env
+OPENROUTER_API_KEY=your_openrouter_api_key
+OPENROUTER_MODEL_NAME=your_preferred_model
+MONGO_URI=mongodb://localhost:27017/computer-shop
+PORT=3000
 ```
+
+4. Start the server:
+```bash
 node server.js
 ```
 
-# Google GenAI
+The application will be accessible at `http://localhost:3000`
 
-The Chatbot is constructed using Google's Gemini.
+## Project Structure
 
-https://ai.google.dev/api?lang=node
+- `server.js` - Main Express server
+- `ai.js` - AI model and graph implementation
+- `rag.js` - RAG system for knowledge base retrieval
+- `systemPrompt.js` - System prompt for the AI assistant
+- `KB.txt` - Knowledge base with product and service information
+- `helpers.js` - Utility functions
+- `models/short_term_memory.js` - User session memory model
+- `public/index.html` - Frontend interface
 
-Create your API key
+## Knowledge Base
 
-https://ai.google.dev/gemini-api/docs/api-key
+The chatbot uses `KB.txt` as its knowledge source, containing information about:
+- Working hours and contact information
+- Products in stock (computers, laptops, smartphones, accessories)
+- Services offered
+- Repair and warranty policies
+- Payment methods
+- Return/exchange policies
+- Frequently asked questions
+
+## API Endpoints
+
+- `POST /api/chat` - Send a message to the AI assistant
+
+## How It Works
+
+1. The system connects to MongoDB for session storage
+2. When a user sends a message, it retrieves relevant information from the knowledge base using the RAG system
+3. The AI model processes the user's query along with the retrieved context
+4. The response is sent back to the client
+
+## Author
+
+Abdelrhman Yaseen
