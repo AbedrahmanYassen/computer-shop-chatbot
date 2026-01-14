@@ -1,6 +1,8 @@
 # NovaTech Computers - Chatbot
 
 A chatbot application for NovaTech Computers, a fictional computer shop that sells computers, accessories, and provides repair services.
+<img width="1599" height="739" alt="Screenshot 2026-01-06 123107" src="https://github.com/user-attachments/assets/2d995a79-e195-40dd-bbf8-f88fd3f45c9b" />
+
 
 ## Overview
 
