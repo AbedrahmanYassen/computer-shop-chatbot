@@ -24,8 +24,6 @@ NovaTech Assistant is an AI-powered chatbot that helps customers find informatio
 - LangChain
 - LangGraph
 - OpenRouter API
-- MongoDB
-- Mongoose
 - Multer
 - Dotenv
 
